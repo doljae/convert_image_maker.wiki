@@ -7,7 +7,7 @@
 * [Usage](#usage)
   * [Structure](#structure)
   * [How to use](#How-to-use)
-* [Troubleshoots](Troubleshoots)
+* [Troubleshoots](#Troubleshoots)
 
 <!-- ABOUT THE PROJECT -->
 
