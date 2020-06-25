@@ -192,4 +192,5 @@ convert_type=4 --> GAN conversion
 ```
 The target of all conversion methods is the object image extracted from the original image.<br>
 
-*About convert_type=3
+6. Result
+The converted image is saved in `./image/result_images/converted_image.jpg`. (See [Structure](#structure))
