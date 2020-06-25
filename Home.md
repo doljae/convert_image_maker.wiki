@@ -7,23 +7,9 @@
 * [Usage](#usage)
   * [Structure](#structure)
   * [How to use](#How-to-use)
+* [Troubleshoots](Troubleshoots)
 
 <!-- ABOUT THE PROJECT -->
-## About The Project
-When you enter an image, it creates a transformed image with some modifications to the objects inside the original image.<br>
-
-Brief description
-* When you input an image, objects inside the image are detected through a suitable algorithm.
-* Various conversion methods (rotation, inversion, substitution with other objects, GAN conversion, etc.) are added to objects detected from the original image.
-* Create a new image by combining the original image and the converted object.
-
-### Built With
-
-* [Python 3.7](https://www.python.org/)
-* [OpenCV](https://opencv.org/)
-* [Tensorflow](https://www.tensorflow.org/?hl=ko)
-* [Keras](https://keras.io/)
-
 
 <!-- GETTING STARTED -->
 ## Getting Started
@@ -194,3 +180,13 @@ The target of all conversion methods is the object image extracted from the orig
 
 6. Result
 The converted image is saved in `./image/result_images/converted_image.jpg`. (See [Structure](#structure))
+
+## Troubleshoots
+1. Module version dependency
+This project is module version sensitive. We are currently updating the stable release version, including the latest version of TensorFlow.<br>
+Especially, in case of conversion using GAN model, please check the wiki and error log if it does not work properly.
+
+2. Conversion according to GAN model
+The GAN model converts objects to other similar objects. And, like an AI model, there is a possibility that a similar transformation may be made by learning data, or vice versa.<br><br>
+
+Of course, the conversion itself is fine, so there is no problem when using only the converted internal object image.
