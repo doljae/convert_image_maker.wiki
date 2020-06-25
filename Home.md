@@ -145,6 +145,27 @@ convertTest.image_extract()
 convertTest.image_save_crop_location()
 convertTest.image_convert(convert_type=2)
 # convertTest.image_convert(convert_type=random.randint(1,4))
-
-
 ```
+
+1. Import libraries
+```python
+from image.image_handle import convertImageMaker
+import os
+import glob
+import random
+```
+The python module is sensitive to path setting. Please import the module with the correct path through the functions of the IDE.<br>
+`os`, `glob`, and `random` are not essential import modules.
+
+2. Initialize `convertImageMaker` class
+```python
+convertTest=convertImageMaker()
+```
+This class has 3 functions(`image_extract()`, `image_save_crop_location()`, `image_convert(convert_type=X)`)
+
+3. Object detection & extraction
+```python
+convertTest.image_extract()
+```
+This function searches for the object inside the input image, extracts it and saves it.<br>
+The extracted results are saved in ./image/crop_images. (See [Structure](#structure))
