@@ -6,7 +6,7 @@
   * [Installation](#installation)
 * [Usage](#usage)
   * [Structure](#structure)
-  * [How to use](#Howtouse)
+  * [How to use](#How-to-use)
 
 <!-- ABOUT THE PROJECT -->
 ## About The Project
