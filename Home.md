@@ -55,7 +55,7 @@ pip install -r requirements.txt
 
 2. Clone the repo
 ```sh
-git clone https://github.com/doljae/image2emage.git
+git clone https://github.com/doljae/convert_image_maker.git
 ```
 3. Unzip the repo and put the folder in the path to use the library.
 
@@ -191,5 +191,4 @@ The GAN model converts objects to other similar objects. And, like an AI model, 
 
 Of course, the conversion itself is fine, so there is no problem when using only the converted internal object image.
 
-If other problems occur, please register as an [open issues](https://github.com/doljae/image2emage/issues).
-
+If other problems occur, please register as an [open issues](https://github.com/doljae/convert_image_maker/issues).
