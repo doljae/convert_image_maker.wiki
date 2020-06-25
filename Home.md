@@ -130,3 +130,21 @@ This section describes the overall structure of the project and how to use it.
 ### How to use
 
 Please refer to `test.py` for specific usage.
+```python
+from image.image_handle import convertImageMaker
+import os
+import glob
+import random
+
+files = glob.glob('./image/crop_images/*')
+for f in files:
+    os.remove(f)
+
+convertTest=convertImageMaker()
+convertTest.image_extract()
+convertTest.image_save_crop_location()
+convertTest.image_convert(convert_type=2)
+# convertTest.image_convert(convert_type=random.randint(1,4))
+
+
+```
