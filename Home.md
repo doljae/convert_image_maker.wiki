@@ -190,3 +190,6 @@ Especially, in case of conversion using GAN model, please check the wiki and err
 The GAN model converts objects to other similar objects. And, like an AI model, there is a possibility that a similar transformation may be made by learning data, or vice versa.<br><br>
 
 Of course, the conversion itself is fine, so there is no problem when using only the converted internal object image.
+
+If other problems occur, please register as an [open issues](https://github.com/doljae/image2emage/issues).
+
