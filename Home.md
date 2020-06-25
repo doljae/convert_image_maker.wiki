@@ -168,4 +168,28 @@ This class has 3 functions(`image_extract()`, `image_save_crop_location()`, `ima
 convertTest.image_extract()
 ```
 This function searches for the object inside the input image, extracts it and saves it.<br>
-The extracted results are saved in ./image/crop_images. (See [Structure](#structure))
+The extracted results are saved in `./image/crop_images/crop_X.jpg`. (See [Structure](#structure))
+
+4. Save the location of extracted object in input image
+```python
+convertTest.image_save_crop_location()
+```
+This function stores the location of the extracted object.<br>
+This value is relative to the original image and is represented by four integer values of (x_po, y_po, width, height).<br>
+The results are saved in `./image/crop_images/crop_location.txt`. (See [Structure](#structure))
+
+5.  Transforms the extracted object and combines it with the original image to return the result.
+```python
+convertTest.image_convert(convert_type=2)
+```
+The conversion method is determined by the convert_type parameter.<br>
+The conversion method according to the parameter value is as follows.<br>
+```sh
+convert_type=1 --> Rotation
+convert_type=2 --> Color inversion
+convert_type=3 --> Substitution
+convert_type=4 --> GAN conversion
+```
+The target of all conversion methods is the object image extracted from the original image.<br>
+
+*About convert_type=3
