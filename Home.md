@@ -10,12 +10,14 @@
 * [Troubleshoots](#Troubleshoots)
 
 <!-- ABOUT THE PROJECT -->
+This wiki is about using repo. If you want to know about the overall project, please refer to this [<strong>link</strong>](링크 주소).
 
 <!-- GETTING STARTED -->
 ## Getting Started
 
 This is an example of how you may give instructions on setting up your project locally.
 To get a local copy up and running follow these simple example steps.
+
 
 ### Prerequisites
 
