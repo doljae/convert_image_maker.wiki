@@ -184,13 +184,13 @@ The target of all conversion methods is the object image extracted from the orig
 The converted image is saved in `./image/result_images/converted_image.jpg`. (See [Structure](#structure))
 
 ## Troubleshoots
-1. Module version dependency
+1. Module version dependency<br>
 This project is module version sensitive. We are currently updating the stable release version, including the latest version of TensorFlow.<br>
 Especially, in case of conversion using GAN model, please check the wiki and error log if it does not work properly.
 
-2. Conversion according to GAN model
+2. Conversion according to GAN model<br>
 The GAN model converts objects to other similar objects. And, like an AI model, there is a possibility that a similar transformation may be made by learning data, or vice versa.<br><br>
 
 Of course, the conversion itself is fine, so there is no problem when using only the converted internal object image.
-
+<br>
 If other problems occur, please register as an [open issues](https://github.com/doljae/convert_image_maker/issues).
