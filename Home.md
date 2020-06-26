@@ -10,7 +10,7 @@
 * [Troubleshoots](#Troubleshoots)
 
 <!-- ABOUT THE PROJECT -->
-This wiki is about using repo. If you want to know about the overall project, please refer to this [<strong>link</strong>](링크 주소).
+This wiki is about using repo. If you want to know about the overall project, please refer to this [<strong>link</strong>](https://www.naver.com/).
 
 <!-- GETTING STARTED -->
 ## Getting Started
