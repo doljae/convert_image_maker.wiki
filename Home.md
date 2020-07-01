@@ -7,6 +7,7 @@
 * [Usage](#usage)
   * [Structure](#structure)
   * [How to use](#How-to-use)
+* [Marketing Plan](#marketing-plan)
 * [Troubleshoots](#Troubleshoots)
 
 <!-- ABOUT THE PROJECT -->
@@ -182,6 +183,12 @@ The target of all conversion methods is the object image extracted from the orig
 
 6. Result
 The converted image is saved in `./image/result_images/converted_image.jpg`. (See [Structure](#structure))
+## Marketing Plan
+![0626graduation-200626062401-20](https://user-images.githubusercontent.com/37795866/86231231-3465d480-bbcd-11ea-98f1-9c41eec21cc3.jpg)
+![0626graduation-200626062401-21](https://user-images.githubusercontent.com/37795866/86231234-35970180-bbcd-11ea-9d33-03a46e38a5ff.jpg)
+![0626graduation-200626062401-22](https://user-images.githubusercontent.com/37795866/86231241-36c82e80-bbcd-11ea-86b9-4f6ee5b23ce3.jpg)
+![0626graduation-200626062401-23](https://user-images.githubusercontent.com/37795866/86231243-3760c500-bbcd-11ea-9d6c-b86563483e9f.jpg)
+![0626graduation-200626062401-24](https://user-images.githubusercontent.com/37795866/86231245-3891f200-bbcd-11ea-897f-2d99d075eba2.jpg)
 
 ## Troubleshoots
 1. Module version dependency<br>
